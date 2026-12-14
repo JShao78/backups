@@ -1,0 +1,26 @@
+/* Match the paging end's radius on both sides of the collapsed candidate bar. */
+#fcitx-theme.fcitx-macos .fcitx-panel.fcitx-horizontal-tb:has(
+  .fcitx-hoverables.fcitx-horizontal:not(.fcitx-horizontal-scroll)
+) {
+  --margin: 4px;
+  --top-padding: 4px;
+  --bottom-padding: 4px;
+  --left-padding: 8px;
+  --right-padding: 8px;
+  --candidate-end-radius: calc(
+    (max(24px, var(--text-font-size, 16px))
+      + var(--top-padding, 3px)
+      + var(--bottom-padding, 3px)
+      + 2 * var(--margin, 0px)) / 2
+      + var(--border-width, 1px)
+  );
+  border-radius: var(--candidate-end-radius);
+}
+
+/* Inset the highlight by the frame border and candidate margin. */
+#fcitx-theme.fcitx-macos .fcitx-panel.fcitx-horizontal-tb
+.fcitx-hoverables.fcitx-horizontal:not(.fcitx-horizontal-scroll) .fcitx-candidate-inner {
+  border-radius: max(0px, calc(
+    var(--candidate-end-radius) - var(--border-width, 1px) - var(--margin, 0px)
+  ));
+}
