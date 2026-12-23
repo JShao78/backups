@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="day-ring" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.38"/>
+      <stop offset="50%" stop-color="#db2777" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#d97706" stop-opacity="0.28"/>
+    </linearGradient>
+    <linearGradient id="day-star" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366f1"/>
+      <stop offset="55%" stop-color="#ec4899"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+    <style>
+      .tw-a { animation: tw 5.8s ease-in-out infinite; }
+      .tw-b { animation: tw 7.4s ease-in-out 1.8s infinite; }
+      .orb { animation: pulse 10s ease-in-out infinite; transform-origin: 960px 220px; }
+      .orb-dot { animation: spin 48s linear infinite; transform-origin: 960px 220px; }
+      @keyframes tw { 0%, 100% { opacity: 0.2; } 50% { opacity: 0.68; } }
+      @keyframes pulse { 0%, 100% { opacity: 0.4; } 50% { opacity: 0.72; } }
+      @keyframes spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+      @media (prefers-reduced-motion: reduce) {
+        .tw-a, .tw-b, .orb, .orb-dot { animation: none; }
+      }
+    </style>
+  </defs>
+
+  <!-- Fully transparent background: zero rectangular edge or seam over chat wallpaper -->
+
+  <g class="orb">
+    <ellipse cx="960" cy="220" rx="88" ry="27" transform="rotate(-22 960 220)" fill="none" stroke="url(#day-ring)" stroke-width="1.2"/>
+    <ellipse cx="960" cy="220" rx="68" ry="21" transform="rotate(28 960 220)" fill="none" stroke="#8b5cf6" stroke-opacity="0.22" stroke-width="0.9"/>
+  </g>
+  <g class="orb-dot">
+    <circle cx="1040" cy="194" r="2.6" fill="#f59e0b" fill-opacity="0.55"/>
+    <circle cx="884" cy="246" r="2.2" fill="#6366f1" fill-opacity="0.55"/>
+  </g>
+  <path class="tw-a" d="M960 194 C963 211 969 217 986 220 C969 223 963 229 960 246 C957 229 951 223 934 220 C951 217 957 211 960 194 Z" fill="url(#day-star)" fill-opacity="0.45"/>
+
+  <path class="tw-b" d="M188 232 C190 240 193 243 201 245 C193 247 190 250 188 258 C186 250 183 247 175 245 C183 243 186 240 188 232 Z" fill="#6366f1" fill-opacity="0.4"/>
+  <path class="tw-a" d="M196 926 C198 933 201 936 208 938 C201 940 198 943 196 950 C194 943 191 940 184 938 C191 936 194 933 196 926 Z" fill="#ec4899" fill-opacity="0.38"/>
+  <path class="tw-b" d="M1004 918 C1006 925 1009 928 1016 930 C1009 932 1006 935 1004 942 C1002 935 999 932 992 930 C999 928 1002 925 1004 918 Z" fill="#d97706" fill-opacity="0.36"/>
+
+  <circle class="tw-a" cx="156" cy="460" r="1.9" fill="#8b5cf6" fill-opacity="0.34"/>
+  <circle class="tw-b" cx="1044" cy="540" r="2.0" fill="#ec4899" fill-opacity="0.3"/>
+  <circle class="tw-a" cx="176" cy="760" r="1.7" fill="#0d9488" fill-opacity="0.28"/>
+  <circle class="tw-b" cx="1018" cy="730" r="1.7" fill="#6366f1" fill-opacity="0.28"/>
+</svg>

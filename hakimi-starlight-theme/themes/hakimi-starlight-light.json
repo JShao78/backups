@@ -1,0 +1,62 @@
+{
+  "id": "hakimi-starlight-light",
+  "label": "Hakimi Starlight",
+  "mode": "light",
+  "seeds": {
+    "background": "#f6f4ff",
+    "foreground": "#1e1f38",
+    "primary": "#5b56d6",
+    "primaryForeground": "#f8f7ff",
+    "codeForeground": "#c01679",
+    "sidebar": "#eeeafd",
+    "card": "#ffffff",
+    "homeGlow": "#c4b5fd45",
+    "border": "#6d28d933",
+    "cardBorder": "#6d28d933",
+    "link": "#3b5bdb",
+    "success": "#0d7a5f",
+    "warning": "#9a5b08",
+    "error": "#be123c",
+    "sidebarStrong": "#e5dfff",
+    "cardStrong": "#ffffff",
+    "borderStrong": "#5b21b642",
+    "cardBorderStrong": "#5b21b64d"
+  },
+  "syntax": {
+    "comment": "#646787",
+    "punctuation": "#545878",
+    "property": "#2c4ec4",
+    "deleted": "#be123c",
+    "inserted": "#0d7a5f",
+    "tag": "#a22b7d",
+    "constant": "#9a5b08",
+    "number": "#b45309",
+    "string": "#0f766e",
+    "attrName": "#6d28d9",
+    "builtin": "#0369a1",
+    "operator": "#9d174d",
+    "variable": "#1e1f38",
+    "attrValue": "#1d4ed8",
+    "keyword": "#7e22ce",
+    "function": "#4338ca",
+    "className": "#9a5b08",
+    "regex": "#be123c"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/hakimi-home-light.svg",
+      "rendering": "auto",
+      "opacity": 0.9
+    },
+    "chat": {
+      "src": "assets/hakimi-home.jpg",
+      "rendering": "auto",
+      "opacity": 0.07
+    },
+    "chatColumn": {
+      "src": "assets/hakimi-star-orbit-light.svg",
+      "rendering": "auto",
+      "opacity": 0.35
+    }
+  }
+}

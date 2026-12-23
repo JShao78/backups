@@ -8,6 +8,7 @@
 | --- | --- | --- |
 | Zsh | [`.zshrc`](./.zshrc) | Oh My Zsh 配置和 `apple` 终端主题 |
 | 小企鹅输入法 | [`fcitx5-macos/`](./fcitx5-macos/) | 横排候选窗主题，包含浅色和深色配色、紧凑间距、对称圆角，以及配套 CSS |
+| Antigravity 主题 | [`hakimi-starlight-theme/`](./hakimi-starlight-theme/) | Google Antigravity 官方 `/theme` 插件格式的哈基米深浅双模式主题与动态星轨 SVG |
 
 ## 恢复方式
 
@@ -22,3 +23,7 @@
 先安装 Fcitx5 macOS，再按照[主题恢复说明](./fcitx5-macos/README.md)放置 `webpanel.conf` 和配套 CSS。恢复这两个文件后，重启小企鹅即可加载主题。
 
 这里备份的是候选窗外观。雾凇拼音方案、模糊音、候选数量和用户词库由 Rime 单独管理。
+
+### Antigravity 主题
+
+将 [`hakimi-starlight-theme/`](./hakimi-starlight-theme/) 复制到 `~/.gemini/config/plugins/hakimi-starlight-theme/`，然后在 **Plugins** 页面或 **Settings > Appearance > Preset** 中启用 **Hakimi Starlight**。详见[主题说明](./hakimi-starlight-theme/README.md)。

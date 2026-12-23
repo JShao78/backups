@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="ring-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a6baff" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#f5a6d8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#fde68a" stop-opacity="0.45"/>
+    </linearGradient>
+    <linearGradient id="star-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#eef2ff"/>
+      <stop offset="50%" stop-color="#a6baff"/>
+      <stop offset="100%" stop-color="#f5a6d8"/>
+    </linearGradient>
+    <style>
+      .twinkle-a { animation: tw 5.4s ease-in-out infinite; }
+      .twinkle-b { animation: tw 7.2s ease-in-out 1.6s infinite; }
+      .twinkle-c { animation: tw 6.1s ease-in-out 3.1s infinite; }
+      .orbit-pulse { animation: pulse 9s ease-in-out infinite; transform-origin: 210px 185px; }
+      .orbit-slow { animation: spin 44s linear infinite; transform-origin: 210px 185px; }
+      .star-breath { animation: sb 4.8s ease-in-out infinite; transform-origin: 210px 185px; }
+      @keyframes tw {
+        0%, 100% { opacity: 0.18; }
+        50% { opacity: 0.88; }
+      }
+      @keyframes pulse {
+        0%, 100% { opacity: 0.3; }
+        50% { opacity: 0.58; }
+      }
+      @keyframes spin {
+        0% { transform: rotate(0deg); }
+        100% { transform: rotate(360deg); }
+      }
+      @keyframes sb {
+        0%, 100% { opacity: 0.48; transform: scale(0.95); }
+        50% { opacity: 0.88; transform: scale(1.05); }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .twinkle-a, .twinkle-b, .twinkle-c, .orbit-pulse, .orbit-slow, .star-breath {
+          animation: none;
+        }
+      }
+    </style>
+  </defs>
+
+  <!-- Fully transparent background: zero rectangular edge or seam over chat wallpaper -->
+
+  <!-- Delicate Gemini star-orbit emblem (kept well inside safe margins) -->
+  <g>
+    <g class="orbit-pulse">
+      <ellipse cx="210" cy="185" rx="74" ry="23" transform="rotate(-24 210 185)" fill="none" stroke="url(#ring-grad)" stroke-width="1.2"/>
+      <ellipse cx="210" cy="185" rx="58" ry="18" transform="rotate(32 210 185)" fill="none" stroke="#f5a6d8" stroke-opacity="0.3" stroke-width="0.9"/>
+    </g>
+    <g class="orbit-slow">
+      <circle cx="274" cy="164" r="2.1" fill="#fde68a" fill-opacity="0.85"/>
+      <circle cx="148" cy="206" r="1.7" fill="#a6baff" fill-opacity="0.8"/>
+    </g>
+    <path class="star-breath" d="M210 162 C213 176 219 182 233 185 C219 188 213 194 210 208 C207 194 201 188 187 185 C201 182 207 176 210 162 Z" fill="url(#star-grad)"/>
+  </g>
+
+  <!-- Symmetric subtle 4-point sparkles well away from edges -->
+  <path class="twinkle-a" d="M1015 225 C1017 232 1020 235 1027 237 C1020 239 1017 242 1015 249 C1013 242 1010 239 1003 237 C1010 235 1013 232 1015 225 Z" fill="#fde68a"/>
+  <path class="twinkle-b" d="M1025 918 C1027 925 1030 928 1037 930 C1030 932 1027 935 1025 942 C1023 935 1020 932 1013 930 C1020 928 1023 925 1025 918 Z" fill="#f5a6d8"/>
+  <path class="twinkle-c" d="M175 928 C177 935 180 938 187 940 C180 942 177 945 175 952 C173 945 170 942 163 940 C170 938 173 935 175 928 Z" fill="#a6baff"/>
+
+  <!-- Delicate starfield dots (symmetric safe margins) -->
+  <circle class="twinkle-a" cx="148" cy="360" r="1.4" fill="#eef2ff"/>
+  <circle class="twinkle-b" cx="182" cy="520" r="1.2" fill="#a6baff"/>
+  <circle class="twinkle-c" cx="142" cy="680" r="1.5" fill="#f5a6d8"/>
+  <circle class="twinkle-a" cx="196" cy="806" r="1.1" fill="#fde68a"/>
+  <circle class="twinkle-b" cx="1052" cy="378" r="1.2" fill="#eef2ff"/>
+  <circle class="twinkle-c" cx="1018" cy="542" r="1.5" fill="#f5a6d8"/>
+  <circle class="twinkle-a" cx="1058" cy="702" r="1.1" fill="#6ee7b7"/>
+  <circle class="twinkle-b" cx="1004" cy="818" r="1.4" fill="#fde68a"/>
+  <circle class="twinkle-c" cx="928" cy="1024" r="1.2" fill="#a6baff"/>
+  <circle class="twinkle-a" cx="272" cy="1032" r="1.3" fill="#f5a6d8"/>
+</svg>
