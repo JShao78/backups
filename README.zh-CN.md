@@ -1,0 +1,31 @@
+# backups
+
+[English](./README.md) | 简体中文
+
+个人 macOS 配置备份。换电脑或重装后，可以按需恢复终端、输入法和 Antigravity 主题的设置。
+
+## 备份内容
+
+| 配置 | 文件 | 内容 |
+| --- | --- | --- |
+| Zsh | [`.zshrc`](./.zshrc) | Oh My Zsh 配置和 `apple` 终端主题 |
+| 小企鹅输入法 | [`fcitx5-macos/`](./fcitx5-macos/) | 横排候选窗主题，包含浅色和深色配色、紧凑间距、对称圆角，以及配套 CSS |
+| Antigravity 主题 | [`hakimi-starlight-theme/`](./hakimi-starlight-theme/) | Google Antigravity 官方 `/theme` 插件格式的哈基米深浅双模式主题与动态星轨 SVG |
+
+## 恢复方式
+
+### Zsh
+
+1. 确认已安装 Oh My Zsh。备份默认从 `~/.oh-my-zsh` 加载它。
+2. 备份现有的 `~/.zshrc`，再把仓库的 [`.zshrc`](./.zshrc) 复制到该位置。
+3. 打开一个新的终端窗口，确认主题和配置已加载。
+
+### 小企鹅输入法
+
+先安装 Fcitx5 macOS，再按照[主题恢复说明](./fcitx5-macos/README.md)放置 `webpanel.conf` 和配套 CSS。恢复这两个文件后，重启小企鹅即可加载主题。
+
+这里备份的是候选窗外观。雾凇拼音方案、模糊音、候选数量和用户词库由 Rime 单独管理。
+
+### Antigravity 主题
+
+将 [`hakimi-starlight-theme/`](./hakimi-starlight-theme/) 复制到 `~/.gemini/config/plugins/hakimi-starlight-theme/`，然后在 **Plugins** 页面或 **Settings > Appearance > Preset** 中启用 **Hakimi Starlight**。详见[主题说明](./hakimi-starlight-theme/README.md)。

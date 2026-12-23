@@ -1,29 +1,31 @@
 # backups
 
-个人 macOS 配置备份。换电脑或重装后，可以按需恢复终端和输入法的设置。
+English | [简体中文](./README.zh-CN.md)
 
-## 备份内容
+Personal macOS configuration backups for restoring terminal, input method, and Antigravity theme settings after switching Macs or reinstalling macOS.
 
-| 配置 | 文件 | 内容 |
+## Contents
+
+| Config | Path | Description |
 | --- | --- | --- |
-| Zsh | [`.zshrc`](./.zshrc) | Oh My Zsh 配置和 `apple` 终端主题 |
-| 小企鹅输入法 | [`fcitx5-macos/`](./fcitx5-macos/) | 横排候选窗主题，包含浅色和深色配色、紧凑间距、对称圆角，以及配套 CSS |
-| Antigravity 主题 | [`hakimi-starlight-theme/`](./hakimi-starlight-theme/) | Google Antigravity 官方 `/theme` 插件格式的哈基米深浅双模式主题与动态星轨 SVG |
+| Zsh | [`.zshrc`](./.zshrc) | Oh My Zsh configuration with the `apple` theme |
+| Fcitx5 macOS | [`fcitx5-macos/`](./fcitx5-macos/) | Horizontal candidate window theme with light/dark palettes, compact spacing, symmetric rounded corners, and companion CSS |
+| Antigravity Theme | [`hakimi-starlight-theme/`](./hakimi-starlight-theme/) | Official Google Antigravity `/theme` plugin (Hakimi Starlight dark + light modes and animated star-orbit SVGs) |
 
-## 恢复方式
+## Restore
 
 ### Zsh
 
-1. 确认已安装 Oh My Zsh。备份默认从 `~/.oh-my-zsh` 加载它。
-2. 备份现有的 `~/.zshrc`，再把仓库的 [`.zshrc`](./.zshrc) 复制到该位置。
-3. 打开一个新的终端窗口，确认主题和配置已加载。
+1. Make sure Oh My Zsh is installed. The backup loads it from `~/.oh-my-zsh` by default.
+2. Back up your existing `~/.zshrc`, then copy [`.zshrc`](./.zshrc) to `~/.zshrc`.
+3. Open a new terminal window to confirm the theme and configuration are loaded.
 
-### 小企鹅输入法
+### Fcitx5 macOS
 
-先安装 Fcitx5 macOS，再按照[主题恢复说明](./fcitx5-macos/README.md)放置 `webpanel.conf` 和配套 CSS。恢复这两个文件后，重启小企鹅即可加载主题。
+Install Fcitx5 macOS first, then follow the [theme restore guide](./fcitx5-macos/README.md) to place `webpanel.conf` and the companion CSS. Restart Fcitx5 macOS to apply the theme.
 
-这里备份的是候选窗外观。雾凇拼音方案、模糊音、候选数量和用户词库由 Rime 单独管理。
+This backup covers only the candidate window appearance. The Rime Ice schema, fuzzy pinyin rules, candidate count, and user dictionary are managed separately by Rime.
 
-### Antigravity 主题
+### Antigravity Theme
 
-将 [`hakimi-starlight-theme/`](./hakimi-starlight-theme/) 复制到 `~/.gemini/config/plugins/hakimi-starlight-theme/`，然后在 **Plugins** 页面或 **Settings > Appearance > Preset** 中启用 **Hakimi Starlight**。详见[主题说明](./hakimi-starlight-theme/README.md)。
+Copy [`hakimi-starlight-theme/`](./hakimi-starlight-theme/) to `~/.gemini/config/plugins/hakimi-starlight-theme/`, then enable **Hakimi Starlight** from **Plugins** or **Settings > Appearance > Preset**. See the [theme guide](./hakimi-starlight-theme/README.md) for details.
