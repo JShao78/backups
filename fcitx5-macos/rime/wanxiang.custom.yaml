@@ -1,0 +1,14 @@
+patch:
+  "menu/page_size": 6
+  "switches/@6/reset": 1 # 启动万象时显示带声调的输入拼音
+  "key_binder/import_preset": wanxiang_defaults
+  # Ctrl+S 恢复声调显示，Shift+Return 上屏后保留声调显示。
+  "key_binder/bindings/@11": {when: has_menu, accept: "Control+s", send_sequence: "{option:tone_display=true}"}
+  "key_binder/bindings/@20/send_sequence": "{option:tone_display=true}{Shift+Return}"
+  "recognizer/import_preset": wanxiang_defaults
+  "speller/algebra":
+    __patch:
+      - wanxiang_algebra:/模糊音_en_eng
+      - wanxiang_algebra:/模糊音_in_ing
+      - wanxiang_algebra:/base/全拼
+      - wanxiang_algebra:/26jian

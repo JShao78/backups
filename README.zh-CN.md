@@ -24,7 +24,7 @@
 
 先安装 Fcitx5 macOS，再按照[主题恢复说明](./fcitx5-macos/README.md)放置 `webpanel.conf` 和配套 CSS。恢复这两个文件后，重启小企鹅即可加载主题。
 
-这里备份的是候选窗外观。雾凇拼音方案、模糊音、候选数量和用户词库由 Rime 单独管理。
+同一目录也保存了[万象全拼的声调显示配置](./fcitx5-macos/README.md#万象全拼声调显示)。雾凇配置和个人词库由本机的 Rime 管理。
 
 ### Antigravity 主题
 

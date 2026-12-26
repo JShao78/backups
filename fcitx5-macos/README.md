@@ -7,4 +7,14 @@
 1. 将 `webpanel.conf` 放到 `~/.config/fcitx5/conf/webpanel.conf`。如果目标文件已存在，先备份它。
 2. 将 `symmetric-candidate-corners.css` 放到 `~/.local/share/fcitx5/www/css/symmetric-candidate-corners.css`，然后重启小企鹅。
 
-这份备份包含候选窗配置和样式表。雾凇拼音的候选数量、模糊音及用户词库由 Rime 单独管理。
+## 万象全拼声调显示
+
+[wanxiang.custom.yaml](./rime/wanxiang.custom.yaml) 备份了小企鹅中万象 Base 18.4.2 的自定义配置。
+
+- 启动万象后，输入区默认显示带声调的拼音。例如打 `nihao` 时显示 `nǐ hǎo`。
+- 编辑拼音时，Ctrl+S 开启声调显示。需要切换显示方式时，可以使用万象菜单里的「原编码／有声调／无声调」。
+- Shift+回车原有的按键转发保留，执行后声调显示继续开启。Ctrl+回车仍用于直接上屏输入区的拼音。
+
+恢复到同一套安装时，将备份放到 `~/.local/share/fcitx5/rime/wanxiang.custom.yaml` 后重新部署。完整备份引用共用目录里的 `wanxiang_defaults.yaml`。如果是独立安装万象，或已有自己的补丁，请把与声调相关的三项合并到现有 `patch`，并确认当前版本中 `switches` 和 `key_binder/bindings` 的对应位置。
+
+候选窗样式和雾凇配置由各自的文件管理。个人词库保存在本机。

@@ -24,7 +24,7 @@ Personal macOS configuration backups for restoring terminal, input method, and A
 
 Install Fcitx5 macOS first, then follow the [theme restore guide](./fcitx5-macos/README.md) to place `webpanel.conf` and the companion CSS. Restart Fcitx5 macOS to apply the theme.
 
-This backup covers only the candidate window appearance. The Rime Ice schema, fuzzy pinyin rules, candidate count, and user dictionary are managed separately by Rime.
+The [Fcitx5 guide](./fcitx5-macos/README.md#万象全拼声调显示) also covers the Wanxiang full-pinyin tone-display backup. Rime Ice settings and personal dictionaries are managed locally in Rime.
 
 ### Antigravity Theme
 
