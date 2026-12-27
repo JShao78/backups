@@ -17,4 +17,11 @@
 
 恢复到同一套安装时，将备份放到 `~/.local/share/fcitx5/rime/wanxiang.custom.yaml` 后重新部署。完整备份引用共用目录里的 `wanxiang_defaults.yaml`。如果是独立安装万象，或已有自己的补丁，请把与声调相关的三项合并到现有 `patch`，并确认当前版本中 `switches` 和 `key_binder/bindings` 的对应位置。
 
+## 万象药品词库
+
+这份配置通过 `translator/packs` 加载官方药品名扩展词库。
+
+1. 下载 [`yaopin.dict.yaml`](https://raw.githubusercontent.com/amzxyz/rime-wanxiang-data/20836e9d4fad502e2804e0a6b91c1072312b2bdc/dicts/yaopin.dict.yaml)，放到 `~/.local/share/fcitx5/rime/yaopin.dict.yaml`。
+2. 恢复备份中的 `wanxiang.custom.yaml`，或把其中的 `translator/packs/+` 段合并到现有 `patch`，然后在小企鹅菜单选择「重新部署」。
+
 候选窗样式和雾凇配置由各自的文件管理。个人词库保存在本机。

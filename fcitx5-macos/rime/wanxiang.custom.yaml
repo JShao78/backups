@@ -1,4 +1,6 @@
 patch:
+  "translator/packs/+":
+    - yaopin # 官方药品名扩展词库
   "menu/page_size": 6
   "switches/@6/reset": 1 # 启动万象时显示带声调的输入拼音
   "key_binder/import_preset": wanxiang_defaults
