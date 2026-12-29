@@ -2,7 +2,7 @@
 
 [English](./README.md) | 简体中文
 
-个人 macOS 配置备份。换电脑或重装后，可以按需恢复终端、输入法和 Antigravity 主题的设置。
+个人 macOS 配置备份。换电脑或重装后，可以按需恢复终端、输入法、键盘和 Antigravity 主题的设置。
 
 ## 备份内容
 
@@ -11,6 +11,7 @@
 | Zsh | [`.zshrc`](./.zshrc) | Oh My Zsh 配置和 `apple` 终端主题 |
 | 小企鹅输入法 | [`fcitx5-macos/`](./fcitx5-macos/) | 横排候选窗主题，包含浅色和深色配色、紧凑间距、对称圆角，以及配套 CSS |
 | Antigravity 主题 | [`hakimi-starlight-theme/`](./hakimi-starlight-theme/) | Google Antigravity 官方 `/theme` 插件格式的哈基米深浅双模式主题与动态星轨 SVG |
+| NuPhy Halo75 V2 | [`nuphy-halo75-v2/`](./nuphy-halo75-v2/) | Mac 版 VIA 布局、原始备份、Fn 快捷键与恢复步骤 |
 
 ## 恢复方式
 

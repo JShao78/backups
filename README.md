@@ -2,7 +2,7 @@
 
 English | [简体中文](./README.zh-CN.md)
 
-Personal macOS configuration backups for restoring terminal, input method, and Antigravity theme settings after switching Macs or reinstalling macOS.
+Personal macOS configuration backups for restoring terminal, input method, keyboard, and Antigravity theme settings after switching Macs or reinstalling macOS.
 
 ## Contents
 
@@ -11,6 +11,7 @@ Personal macOS configuration backups for restoring terminal, input method, and A
 | Zsh | [`.zshrc`](./.zshrc) | Oh My Zsh configuration with the `apple` theme |
 | Fcitx5 macOS | [`fcitx5-macos/`](./fcitx5-macos/) | Horizontal candidate window theme with light/dark palettes, compact spacing, symmetric rounded corners, and companion CSS |
 | Antigravity Theme | [`hakimi-starlight-theme/`](./hakimi-starlight-theme/) | Official Google Antigravity `/theme` plugin (Hakimi Starlight dark + light modes and animated star-orbit SVGs) |
+| NuPhy Halo75 V2 | [`nuphy-halo75-v2/`](./nuphy-halo75-v2/) | Mac VIA layout, original backup, and Fn shortcuts |
 
 ## Restore
 
