@@ -1,4 +1,6 @@
-# hakimi-starlight-theme
+# Hakimi Starlight 主题
+
+简体中文 | [English](./README.en.md)
 
 Google Antigravity 官方 `/theme` 插件格式的哈基米主题备份（深色 + 浅色双模式，无 CDP 注入）。
 

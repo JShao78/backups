@@ -9,15 +9,15 @@ Personal macOS configuration backups for restoring terminal, input method, keybo
 | Config | Path | Description |
 | --- | --- | --- |
 | Zsh | [`.zshrc`](./.zshrc) | Oh My Zsh configuration with the `apple` theme |
-| Fcitx5 macOS | [`fcitx5-macos/`](./fcitx5-macos/) | Horizontal candidate window theme with light/dark palettes, compact spacing, symmetric rounded corners, and companion CSS |
-| Antigravity Theme | [`hakimi-starlight-theme/`](./hakimi-starlight-theme/) | Official Google Antigravity `/theme` plugin (Hakimi Starlight dark + light modes and animated star-orbit SVGs) |
-| NuPhy Halo75 V2 | [`nuphy-halo75-v2/`](./nuphy-halo75-v2/) | Mac VIA layout, original backup, and Fn shortcuts |
+| Fcitx5 macOS | [`fcitx5-macos/`](./fcitx5-macos/) · [Guide](./fcitx5-macos/README.en.md) | Horizontal candidate window theme with light/dark palettes, compact spacing, symmetric rounded corners, and companion CSS |
+| Antigravity Theme | [`hakimi-starlight-theme/`](./hakimi-starlight-theme/) · [Guide](./hakimi-starlight-theme/README.en.md) | Official Google Antigravity `/theme` plugin (Hakimi Starlight dark + light modes and animated star-orbit SVGs) |
+| NuPhy Halo75 V2 | [`nuphy-halo75-v2/`](./nuphy-halo75-v2/) · [Guide](./nuphy-halo75-v2/README.en.md) | Mac VIA layout, original backup, and Fn shortcuts |
 
 ## Restore
 
 ### NuPhy Halo75 V2
 
-If Fn shortcuts still trigger Mac actions after switching to Windows, press **Fn + Esc** once while in Windows mode. [Recovery details](./nuphy-halo75-v2/README.md#切到-windows-后恢复-fn-功能)
+If Fn shortcuts still trigger Mac actions after switching to Windows, press **Fn + Esc** once while in Windows mode. [Recovery details](./nuphy-halo75-v2/README.en.md#restore-fn-shortcuts-on-windows)
 
 ### Zsh
 
@@ -27,10 +27,10 @@ If Fn shortcuts still trigger Mac actions after switching to Windows, press **Fn
 
 ### Fcitx5 macOS
 
-Install Fcitx5 macOS first, then follow the [theme restore guide](./fcitx5-macos/README.md) to place `webpanel.conf` and the companion CSS. Restart Fcitx5 macOS to apply the theme.
+Install Fcitx5 macOS first, then follow the [theme restore guide](./fcitx5-macos/README.en.md) to place `webpanel.conf` and the companion CSS. Restart Fcitx5 macOS to apply the theme.
 
-The [Fcitx5 guide](./fcitx5-macos/README.md#万象全拼声调显示) also covers the Wanxiang full-pinyin tone-display backup. Rime Ice settings and personal dictionaries are managed locally in Rime.
+The [Fcitx5 guide](./fcitx5-macos/README.en.md#wanxiang-full-pinyin-tone-marks) also covers the Wanxiang full-pinyin tone-display backup. Rime Ice settings and personal dictionaries are managed locally in Rime.
 
 ### Antigravity Theme
 
-Copy [`hakimi-starlight-theme/`](./hakimi-starlight-theme/) to `~/.gemini/config/plugins/hakimi-starlight-theme/`, then enable **Hakimi Starlight** from **Plugins** or **Settings > Appearance > Preset**. See the [theme guide](./hakimi-starlight-theme/README.md) for details.
+Copy [`hakimi-starlight-theme/`](./hakimi-starlight-theme/) to `~/.gemini/config/plugins/hakimi-starlight-theme/`, then enable **Hakimi Starlight** from **Plugins** or **Settings > Appearance > Preset**. See the [theme guide](./hakimi-starlight-theme/README.en.md) for details.

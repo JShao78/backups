@@ -1,5 +1,7 @@
 # NuPhy Halo75 V2 · Mac 快捷键
 
+简体中文 | [English](./README.en.md)
+
 将侧面开关放在 Mac。下文 Fn 指键盘右侧的实体 Fn。
 
 | 操作 | 功能 |
