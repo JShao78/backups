@@ -15,6 +15,10 @@
 
 ## 恢复方式
 
+### NuPhy Halo75 V2
+
+切到 Windows 后，如果 Fn 组合键仍执行 Mac 功能，保持 Windows 模式，按一次 **Fn + Esc** 即可切回。[查看恢复说明](./nuphy-halo75-v2/README.md#切到-windows-后恢复-fn-功能)
+
 ### Zsh
 
 1. 确认已安装 Oh My Zsh。备份默认从 `~/.oh-my-zsh` 加载它。

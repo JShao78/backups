@@ -30,10 +30,18 @@
 3. 在「配置 → 保存与加载 → 加载」中选择 [Halo75-Mac.json](./Halo75-Mac.json) 应用最终配置，或选择 [Halo75-original.json](./Halo75-original.json) 恢复本次调整前的布局。
 4. 防抖参数需在 Custom Configs → Debounce 单独核对。备份时按下为 5 ms，松开为 6 ms。布局不包含固件。
 
+## 切到 Windows 后恢复 Fn 功能
+
+如果在 Mac 上开启了标准 F 键模式，忘记切回媒体优先就拨到 Windows，普通打字、Win、Alt 和 F1–F12 仍应正常。Fn + F1–F6、Fn + 空格等组合可能还在执行 Mac 功能。
+
+**保持拨杆在 Windows，按住 Fn，轻按一次 Esc，再松开 Fn。** 这会关闭仍在生效的第 5 层，恢复 Windows 的 Fn 组合键。无需拨回 Mac、重新加载 VIA 布局或刷固件。如果 Fn 功能已经正常，就不用操作。
+
+拨杆切换的是默认层，第 5 层可能继续生效。此时 Fn 会进入第 6 层，其中的 Esc 仍绑定了 `TG(5)`，所以可以手动退出。以上行为根据 [Ryo 1.1.4 拨杆逻辑](https://github.com/ryodeushii/qmk-firmware/blob/ryo-1.1.4/keyboards/nuphy/halo75v2/ansi/user_kb.c) 和本布局推断，尚未实测拨杆切换。
+
 ## 层与兼容性
 
 - 0、1 为 Mac 默认层与 Fn 层，2、3 为 Windows 层，4 为原侧灯层。5 为标准 F 键覆盖层，6、7 为对应的 Fn 和侧灯层。
-- Fn + Esc 使用 TG(5)，不会更改系统偏好。断电后通常回到媒体优先。切换到 Windows 前先切回媒体优先，避免第 5 层继续覆盖。
+- Fn + Esc 使用 TG(5)，不会更改系统偏好。在 Mac 模式下，完全断电重启后通常回到媒体优先。
 - Mac Globe 在两套 Fn 层上均为 CUSTOM(32)。Ryo 1.1.4 发送 Consumer 0x029D，不能保证等同于 Apple 硬件 Fn。可在文本框中按 Fn + 空格观察输入源或表情面板的变化。
 
 [对应的 Ryo 源码](https://github.com/ryodeushii/qmk-firmware/tree/ryo-1.1.4/keyboards/nuphy/halo75v2/ansi)用于解释自定义键，未独立确认在用固件版本。

@@ -15,6 +15,10 @@ Personal macOS configuration backups for restoring terminal, input method, keybo
 
 ## Restore
 
+### NuPhy Halo75 V2
+
+If Fn shortcuts still trigger Mac actions after switching to Windows, press **Fn + Esc** once while in Windows mode. [Recovery details](./nuphy-halo75-v2/README.md#切到-windows-后恢复-fn-功能)
+
 ### Zsh
 
 1. Make sure Oh My Zsh is installed. The backup loads it from `~/.oh-my-zsh` by default.
