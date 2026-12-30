@@ -1,0 +1,51 @@
+# Development
+brew "git"
+brew "git-lfs"
+brew "gh"
+brew "cmake"
+brew "gcc"
+brew "maven"
+brew "node"
+brew "python@3.13"
+brew "python-tk@3.13"
+brew "python@3.14"
+brew "ghc"
+brew "cabal-install"
+brew "powershell"
+cask "android-platform-tools"
+
+# Media, documents and data
+brew "ffmpeg"
+brew "graphviz"
+brew "pandoc"
+brew "poppler"
+brew "hf"
+cask "quicklook-video"
+
+# System and network
+brew "fastfetch"
+brew "macmon"
+brew "smartmontools"
+brew "iperf3"
+brew "samba"
+brew "wakeonlan"
+cask "ghostty"
+cask "neohtop"
+cask "cc-switch"
+cask "tinycast"
+
+# Optional tools recorded for reference
+# brew "nmap"
+# brew "fcrackzip"
+# cask "mitmproxy"
+
+# Third-party packages require individual review
+# tap "humansignal/tap"
+# brew "humansignal/tap/label-studio"
+# tap "yudaotor/lyrimuse"
+# cask "yudaotor/lyrimuse/lyrimuse"
+# tap "sunnyyoung/repo", "https://github.com/sunnyyoung/homebrew-tap.git"
+# cask "sunnyyoung/repo/wechattweak-cli"
+
+# Legacy duplicate of the PowerShell formula
+# cask "powershell"

@@ -1,0 +1,5 @@
+patch:
+  "menu/page_size": 7
+  # Apply the fuzzy finals before converting syllables to Flypy keystrokes.
+  "speller/algebra/@before 0": 'derive/(en|in)$/$1g/'
+  "speller/algebra/@before 1": 'derive/(en|in)g$/$1/'

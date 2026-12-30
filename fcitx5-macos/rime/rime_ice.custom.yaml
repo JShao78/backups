@@ -1,0 +1,8 @@
+patch:
+  "translator/keep_comments": false
+  "menu/page_size": 7
+  "speller/algebra/+":
+    - derive/eng$/en/
+    - derive/en$/eng/
+    - derive/ing$/in/
+    - derive/in$/ing/

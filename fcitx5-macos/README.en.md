@@ -1,8 +1,25 @@
-# Fcitx5 macOS candidate window theme
+# Fcitx5 macOS settings and updates
 
 [简体中文](./README.md) | English
 
 This backup includes a horizontal candidate window with light and dark palettes, compact spacing, and matching rounded corners on the window and selection highlight.
+
+## Settings and schemas
+
+Install Fcitx5 macOS, the Rime add-on and the schemas you use. Save your existing settings and quit Fcitx5. Paths below are relative to this directory.
+
+- Merge `config`, `profile` and the three files in `conf/` into `~/.config/fcitx5/`, preserving the directory structure. Rime is active by default. The order is US keyboard, Rime, German Mac keyboard without dead keys. The status icon is hidden.
+- Merge the relevant patches in `rime/` into `~/.local/share/fcitx5/rime/`. Install Wanxiang before enabling `default.custom.yaml`. The Rime Ice and Flypy patches allow en/eng and in/ing variants and show seven candidates per page. Wanxiang shows six. See the medication dictionary instructions below.
+- Restore the theme below, start Fcitx5 and redeploy Rime. Personal phrases, learned data, sync folders and build outputs are excluded.
+
+## Update scripts
+
+The [scripts](./scripts/) target existing installations. Back up your local Rime directory before double-clicking them. The pair requires Git and Python 3 at the system path.
+
+- **更新万象拼音 - 小企鹅.command** downloads and verifies Wanxiang Base, dictionaries and the LTS model. It skips user dictionaries and custom patches. Run `bash "scripts/更新万象拼音 - 小企鹅.command" --check` here to download, verify and preview changes.
+- **更新雾凇拼音 - 小企鹅.command** requires an existing Rime Ice Git checkout in the Rime directory. Verify the origin remote first. The script only allows a fast-forward from origin/main.
+
+Both scripts request a Rime redeploy after updating.
 
 ## Restore the theme
 
